@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Sec Math Challenge</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="mainPage" class="main-page">
+  <div class="main-card">
+    <h1>🎮 Math Rush</h1>
+    <p>Enter your name to start</p>
+    <input id="mainNameInput" type="text" placeholder="Enter your name" />
+    <button id="startGameBtn">Start Game</button>
+  </div>
+</div>
+
+<div class="app">
+  <div class="card">
+    <div class="topbar">
+      <div>
+        <h1>Math Rush</h1>
+        <p>Sec 1 free · Sec 2 & Sec 3 locked</p>
+      </div>
+      <div id="playerDisplay">👤 Player</div>
+    </div>
+
+    <div class="section-tabs">
+      <button class="section-btn active" data-sec="sec1">Sec 1</button>
+      <button class="section-btn" data-sec="sec2">Sec 2 🔒</button>
+      <button class="section-btn" data-sec="sec3">Sec 3 🔒</button>
+    </div>
+
+    <div class="stats">
+      <div>Progress<br><strong id="progressValue">1 / 30</strong></div>
+      <div>Score<br><strong id="scoreValue">0</strong></div>
+      <div>Time<br><strong id="timeValue">60s</strong></div>
+      <div>Streak<br><strong id="streakValue">0</strong></div>
+    </div>
+
+    <div class="question-card">
+      <div id="questionText">Choose a section to begin</div>
+    </div>
+
+    <div id="answersGrid" class="answers-grid"></div>
+    <div id="feedback"></div>
+
+    <div class="actions">
+      <button id="startBtn">Start / Continue</button>
+      <button id="homeBtn">Home</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+  </div>
+</div>
+
+<div id="paymentModal" class="finish-modal hidden">
+  <div class="finish-card">
+    <h2>🔒 Unlock Premium</h2>
+    <p id="paymentText">Purchase to unlock more questions.</p>
+
+    <div class="price-grid">
+      <div class="price-box">
+        <strong>RM29.90</strong>
+        <span>Single Section</span>
+      </div>
+      <div class="price-box">
+        <strong>RM89.90</strong>
+        <span>Full Unlock</span>
+      </div>
+      <div class="price-box">
+        <strong>RM99.90</strong>
+        <span>Bundle Password</span>
+      </div>
+    </div>
+
+    <button id="fakePayBtn">I Have Purchased</button>
+
+    <div id="codeArea" class="hidden">
+      <p>Enter access password after purchase</p>
+      <input id="unlockInput" type="text" placeholder="Enter access password" />
+      <button id="unlockBtn">Unlock</button>
+      <div id="unlockMsg"></div>
+    </div>
+
+    <button id="closePaymentBtn" class="secondary-btn">Maybe Later</button>
+  </div>
+</div>
+
+<div id="finishModal" class="finish-modal hidden">
+  <div class="finish-card">
+    <h2>🏁 Finished!</h2>
+    <div id="awardText"></div>
+    <div id="starsRow"></div>
+    <div id="finalScore"></div>
+
+    <h3>🏅 Online Leaderboard</h3>
+
+    <div class="leaderboard-header">
+      <div>Rank</div>
+      <div>Name</div>
+      <div>Points</div>
+    </div>
+
+    <div id="leaderboardList"></div>
+
+    <button id="playAgainBtn">Play Again</button>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
